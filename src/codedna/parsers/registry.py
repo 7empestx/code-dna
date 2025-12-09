@@ -83,9 +83,17 @@ def _register_builtin_parsers():
     except ImportError:
         pass
 
-    # Future parsers:
-    # from codedna.parsers.javascript_parser import JavaScriptParser
-    # register_parser(JavaScriptParser)
+    try:
+        from codedna.parsers.javascript_parser import JavaScriptParser
+        register_parser(JavaScriptParser)
+    except ImportError:
+        pass
+
+    try:
+        from codedna.parsers.javascript_parser import TypeScriptParser
+        register_parser(TypeScriptParser)
+    except ImportError:
+        pass
 
 
 _register_builtin_parsers()

@@ -28,6 +28,7 @@ dependencies = [
     "tree-sitter>=0.21.0",
     "tree-sitter-python>=0.21.0",
     "tree-sitter-javascript>=0.21.0",
+    "tree-sitter-typescript>=0.21.0",
     "numpy>=1.24.0",
     "scikit-learn>=1.3.0",
     "click>=8.1.0",
@@ -47,8 +48,8 @@ dev = [
 codedna = "codedna.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/gstarkman/code-dna"
-Repository = "https://github.com/gstarkman/code-dna"
+Homepage = "https://github.com/7empestx/code-dna"
+Repository = "https://github.com/7empestx/code-dna"
 
 [tool.setuptools.packages.find]
 where = ["src"]
